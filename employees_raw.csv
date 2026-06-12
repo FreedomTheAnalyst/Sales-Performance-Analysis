@@ -1,0 +1,41 @@
+employee_id,first_name,last_name,department,office_location,hire_date,annual_salary
+1,Aisha,Ahmed,Customer Support,Liverpool,2021-12-25,67603
+2,Sarah,Jones,Finance,Manchester,2023-05-14,44476
+3,David,Williams,Marketing,Manchester,2023-09-06,55600
+4,Chloe,Walker,Sales,Newcastle,2023-02-13,48088
+5,Grace,Roberts,Customer Support,Cardiff,2022-05-28,60763
+6,James,Wilson,Finance,London,2023-09-09,69447
+7,Emma,Jones,Finance,Bristol,2023-12-10,73965
+8,Chloe,Smith,IT,Liverpool,2021-01-06,33388
+9,Michael,Williams,Sales,Cardiff,2023-07-20,26009
+10,David,Ahmed,Finance,Birmingham,2022-05-09,53730
+11,Chloe,Jones,Customer Support,Manchester,2024-01-17,45258
+12,Sarah,Williams,IT,London,2020-11-18,-35000
+13,Michael,Jones,Operations,Glasgow,2022-06-26,67380
+14,Ethan,Ahmed,Customer Support,Cardiff,2021-07-13,38127
+15,Aisha,Patel,Finance,Glasgow,2022-05-30,31267
+16,Olivia,Smith,IT,London,2021-03-27,49903
+17,James,Brown,Customer Support,Birmingham,2021-09-09,37843
+18,Mohammed,Jones,Sales,Glasgow,2021-11-02,31863
+19,Amelia,Williams,IT,Leeds,2020-09-21,48917
+20,Chloe,Johnson,Sales,Liverpool,2022-03-24,72630
+21,James,Taylor,IT,Liverpool,2020-06-08,44516
+22,Samuel,Thomas,Finance,Manchester,2023-08-04,51373
+23,Samuel,Smith,Customer Support,Glasgow,2021-10-27,35263
+24,Chloe,Johnson,Marketing,Liverpool,2022-06-13,30937
+25,Samuel,Davies,Customer Support,Newcastle,2020-06-10,49936
+26,Joshua,Brown,Marketing,Manchester,2021-11-13,75060
+27,Aisha,Davies,Customer Support,Bristol,2022-11-10,36707
+28,Chloe,Thomas,Marketing,Leeds,2023-08-14,77414
+29,Aisha,Williams,Marketing,Birmingham,2021-06-08,36928
+30,Michael,Williams,Operations,Glasgow,2023-07-10,56382
+31,Joshua,Walker,Marketing,Glasgow,2023-07-08,44718
+32,Michael,Taylor,Finance,Newcastle,2022-06-24,65378
+33,Sarah,Patel,Finance,Glasgow,2022-11-05,28862
+34,Ethan,Smith,Customer Support,Newcastle,2020-04-26,48165
+35,Michael,Evans,IT,Cardiff,2020-07-03,64305
+36,Samuel,Taylor,Customer Support,London,2023-04-03,60327
+37,Ethan,Roberts,Marketing,Bristol,2023-03-16,66718
+38,Mia,Davies,Operations,Manchester,2020-11-04,28054
+39,Joshua,Thomas,HR,Birmingham,2020-06-21,57066
+40,Sarah,Brown,Operations,Cardiff,2023-12-20,52688
